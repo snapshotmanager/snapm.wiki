@@ -28,7 +28,7 @@ See issue [#780](../issues/780) for more details.
 
 There are currently two workarounds for this problem:
 
-* Disable the diffcache with `--cache-mode=never`. This prevents the time-consuming operation from being attempted.
+* Disable the diffcache with `--cache-mode=never`. This prevents the time-consuming operation from being attempted but loses the run-to-run performance benefits the cache normally provides.
 * Limit diff commands to a smaller subtree, for example `/etc`, `/usr`, etc. using the `-s|--start-path` option:
 ```text
 # snapm snapset diff before-upgrade . -x "*lvm*" -x "*.git*" -s /etc
