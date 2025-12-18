@@ -8,7 +8,7 @@ In [v0.6.0](https://github.com/snapshotmanager/snapm/releases/tag/v0.6.0) the `s
 
 No progress is reported during the cache writing progress as `snapm` currently writes the cache using a single call to `pickle.dump()`.
 
-This causes the `snapset {diff,diffreport}` command to appear to hang after printing "Found XXX moves in hh:mm:ss.ms":
+This causes the `snapset {diff,diffreport}` command to appear to hang after printing "Found XXX moves in hh:mm:ss.xx":
 
 ```
 Gathering paths from before-upgrade /: found 260059 paths
