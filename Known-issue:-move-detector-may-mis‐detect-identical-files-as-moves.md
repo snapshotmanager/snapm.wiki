@@ -1,6 +1,8 @@
 ## Summary
 
-In [v0.6.0](https://github.com/snapshotmanager/snapm/releases/tag/v0.6.0) test builds the fsdiff move detector may mis-identify identical files as having been moved (swapped).
+~~In [v0.6.0](https://github.com/snapshotmanager/snapm/releases/tag/v0.6.0) test builds the fsdiff move detector may mis-identify identical files as having been moved (swapped).~~
+
+This issue was resolved prior to the release of [v0.6.0](https://github.com/snapshotmanager/snapm/releases/tag/v0.6.0). This wiki page is retained for historical reference only.
 
 ## Description of problem
 
@@ -35,4 +37,4 @@ The move detector relies on content hashes to detect moves. It currently fails t
 
 ## Status
 
-This issue was addressed in the final [v0.6.0](https://github.com/snapshotmanager/snapm/releases/tag/v0.6.0) release.
+This is resolved in the [v0.6.0](https://github.com/snapshotmanager/snapm/releases/tag/v0.6.0) final release.
