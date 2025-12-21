@@ -1,6 +1,8 @@
 ## Summary
 
-In [v0.6.0](https://github.com/snapshotmanager/snapm/releases/tag/v0.6.0) the `snapset diff` and `snapset diffreport` commands may use large amounts of memory and CPU when generating diffs for file systems with many files and many change records: for example, a diff of the full root file system with a snapshot following a `dnf update` operation.
+~~In [v0.6.0](https://github.com/snapshotmanager/snapm/releases/tag/v0.6.0) the `snapset diff` and `snapset diffreport` commands may use large amounts of memory and CPU when generating diffs for file systems with many files and many change records: for example, a diff of the full root file system with a snapshot following a `dnf update` operation.~~
+
+This issue was resolved prior to the release of [v0.6.0](https://github.com/snapshotmanager/snapm/releases/tag/v0.6.0). This wiki page is retained for historical reference only.
 
 ## Description of problem
 
@@ -99,4 +101,4 @@ The diffcache writes cache files in a single write call without progress notific
 
 ## Status
 
-A future release will include optimization for this case and improved progress reporting.
+This is resolved in the [v0.6.0](https://github.com/snapshotmanager/snapm/releases/tag/v0.6.0) final release.
