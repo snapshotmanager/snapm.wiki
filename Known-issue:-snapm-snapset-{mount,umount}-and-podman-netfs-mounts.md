@@ -2,7 +2,7 @@
 
 In [v0.6.0](https://github.com/snapshotmanager/snapm/releases/tag/v0.6.0) there is a potential interaction between `snapm` file system mounts and `podman` `netfs`/`nsfs` mounts for running containers using `netavark` networking. This problem also affects `umount -R` from `util-linux`.
 
-This issue was resolved via a targeted workaround in v0.7.0 ([#900](https://github.com/snapshotmanager/snapm/pulls/900)).
+This issue was resolved via a targeted workaround in [v0.7.0](https://github.com/snapshotmanager/snapm/releases/tag/v0.7.0) ([#900](https://github.com/snapshotmanager/snapm/pulls/900)).
 
 ## Description of problem
 
