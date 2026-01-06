@@ -2,6 +2,8 @@
 
 In [v0.6.0](https://github.com/snapshotmanager/snapm/releases/tag/v0.6.0) there is a potential interaction between `snapm` file system mounts and `podman` `netfs`/`nsfs` mounts for running containers using `netavark` networking. This problem also affects `umount -R` from `util-linux`.
 
+This issue was resolved via a targeted workaround in v0.7.0 ([#900](https://github.com/snapshotmanager/snapm/pulls/900)).
+
 ## Description of problem
 
 When `podman` containers using `netavark` are in use at the time a snapset is mounted the `snapm snapset umount` command will fail with:
@@ -58,4 +60,4 @@ The `podman` command mounts the `netns` instance twice. This does not appear to 
 
 ## Status
 
-A future release may include a fix or workaround for this issue, depending on the upstream status with the `podman` and `netavark` projects.
+This is resolved in the [v0.7.0](https://github.com/snapshotmanager/snapm/releases/tag/v0.7.0) final release.
